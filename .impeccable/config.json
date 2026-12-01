@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "public/landing/index.html"
+        ],
+        "createdAt": "2026-12-01T15:03:44.872Z",
+        "reason": "Agent: .maps-window is a deliberate browser-window illustration; its title bar sits flush at the top and the screenshot crop fades out at the bottom, while its text keeps a 12px inset"
+      },
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "public/landing/index.html"
+        ],
+        "createdAt": "2026-12-01T15:03:44.888Z",
+        "reason": "Agent: AGENTS.md pins warm cards and a red default for this project (avoid purple or dark defaults)"
+      }
+    ]
+  }
+}

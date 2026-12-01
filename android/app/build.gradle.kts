@@ -11,8 +11,8 @@ android {
         minSdk = 26
         targetSdk = 36
         // Same release as extension/manifest.json; versionCode is major * 10000 + minor * 100 + patch.
-        versionCode = 615
-        versionName = "0.6.15"
+        versionCode = 620
+        versionName = "0.6.20"
     }
 
     buildTypes {
